@@ -67,7 +67,7 @@ enum USER_ROLE {
     - 외부에서 만들어서 넣어줌
 
 - 리뷰 요청 - /v1/progressmission/{missionId}
-  - - github 미션 레포에서 pr 찾아서 리뷰 생성 - 어떤 레포, githubId 
+  - github 미션 레포에서 pr 찾아서 리뷰 생성 - 어떤 레포, githubId 
   - 이력 관리 & 리뷰어에게 알림
   - slack 연동
 - Git 연동
