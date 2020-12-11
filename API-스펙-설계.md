@@ -2,7 +2,7 @@
 
 ### 참여자
 
-참여자 등록 - /v1/signup  , String email, String githubId, String userRole **POST**
+참여자 등록 - /v1/signup  , String email, String githubId, String userRole - **POST**
 
 - 챌린저
   - 미션에 참여하는 사람 등록 
@@ -22,7 +22,7 @@ enum USER_ROLE {
 }
 ```
 
-로그인 - /v1/signin, email, **POST**
+로그인 - /v1/signin, email, - **POST**
 
 세션에 (고유id, githubId), USER_ROLE;
 
@@ -37,7 +37,7 @@ enum USER_ROLE {
 
 ### 미션
 
-- 미션 등록 /v1/mission - 어드민  **POST**
+- 미션 등록 /v1/mission - 어드민 - **POST**
 
   - 미션 레포 만들어져있어야한다.
 
@@ -66,7 +66,7 @@ enum USER_ROLE {
 
     - 외부에서 만들어서 넣어줌
 
-- 리뷰 요청 - /v1/progressmission/{missionId}
+- 리뷰 요청 - /v1/progressmission/{missionId} - **POST**
   - github 미션 레포에서 pr 찾아서 리뷰 생성 - 어떤 레포, githubId 
   - 이력 관리 & 리뷰어에게 알림
   - slack 연동
