@@ -1,0 +1,2 @@
+## Javabom Platform Project Architecture
+
