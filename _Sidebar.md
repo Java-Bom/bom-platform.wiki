@@ -1,7 +1,7 @@
   * [Home](./Home)
   * [기획서 초안](./기획서-초안)
-  * [API 스펙 설계](./API-스펙-설계)
-  * [Proejct Structure](./Proejct-Structure)
+  * [설계](./Proejct-Structure)
+       * [API 스펙 설계](./API-스펙-설계)
        * [도메인 구조](./도메인-구조)
        * [패키지 구조](./패키지-구조)
 
