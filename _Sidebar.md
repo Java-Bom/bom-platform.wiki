@@ -1,4 +1,5 @@
   * [Home](./Home)
+  * [기획서 초안](./기획서-초안)
   * [API 스펙 설계](./API-스펙-설계)
   * [Proejct Structure](./Proejct-Structure)
 
