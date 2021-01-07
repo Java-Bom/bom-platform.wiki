@@ -9,6 +9,7 @@
          * [Component Scan 컨셉](./Spring-ComponentScan-컨셉)
          * [모듈 및 패키지 구조 설계](./모듈-및-패키지-구조-설계)
          * [build.gradle 설정](./build.gradle-설정)
+       * [Event 모듈 설계](./Event-모듈-설계)
   * [외부 API](./외부-API)
        * [GitHub API](./GitHub-API)
   * [팀 규칙](./팀-규칙)
